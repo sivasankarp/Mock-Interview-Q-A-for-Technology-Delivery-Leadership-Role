@@ -6,9 +6,9 @@ I led the delivery of a global customer platform migration from on-prem to AWS. 
 2. How do you ensure applications are scalable, secure, and reliable?
 
 Answer:
-I embed non-functional requirements into the design phase rather than treating them as afterthoughts. For scalability, I use cloud-native services like auto-scaling groups and container orchestration (EKS/AKS). For security, I enforce IAM best practices, encryption, and DevSecOps pipelines with automated vulnerability scanning. For reliability, I adopt blue-green deployments, chaos engineering, and monitoring with Prometheus and CloudWatch.
+I embed non-functional requirements into the design phase rather than treating them as afterthoughts. For scalability, I use cloud-nativxe services like auto-scaling groups and container orchestration (EKS/AKS). For security, I enforce IAM best practices, encryption, and DevSecOps pipelines with automated vulnerability scanning. For reliability, I adopt blue-green deployments, chaos engineering, and monitoring with Prometheus and CloudWatch.
 
-3. How do you recover a challenged project?
+3. How do you recover a challenged project?xq
 
 Answer:
 First, I perform a root-cause assessment—looking at scope, resources, dependencies, and team dynamics. Then I re-baseline the plan with achievable milestones, prioritize critical deliverables, and reset stakeholder expectations. In one instance, I took over a delayed integration project, introduced daily stand-ups with vendors, automated testing to reduce defects, and renegotiated timelines. We turned it around and delivered with minimal penalties.
